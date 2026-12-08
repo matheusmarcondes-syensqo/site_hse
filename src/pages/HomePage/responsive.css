@@ -81,14 +81,14 @@
 @media screen and (max-width: 1500px) {
     header {
         .header-title {
-            width: 220px;
+            width: 250px;
         }
     }
     .links-rapidos {
         .links-cards {
             .links-card {
                 h1 {
-                    font-size: 2vh;
+                    font-size: 16px;
                 }
             }
         }
@@ -98,9 +98,9 @@
 @media screen and (max-width: 720px) {
     header {
         margin: 25px;
-        font-size: 1vh;
+        font-size: 7px;
         .header-title {
-            width: 300px;
+            width: 250px;
         }
     }
     .welcome-section {
@@ -117,27 +117,18 @@
     .links-rapidos {
         margin: 5% 3%;
         .links-cards {
-            display: inline-block;
             justify-content: center;
             align-items: center;
             text-align: center;
             .links-card {
-                display: inline-block;
-                width: 350px;
-                height: 320px;
                 img {
-                    width: 150px;
+                    width: 90px;
                     margin: 15px 0;
-                }
-                h1 {
-                    font-size: 3vh;
-                    max-width: none;
-                    width: auto;
                 }
             }
             .links-card:hover {
                 img {
-                    width: 160px;
+                    width: 100px;
                 }
             }
         }
@@ -187,30 +178,9 @@
     .links-rapidos {
         margin: 5% 3%;
         .links-cards {
-            display: flexbox;
             justify-content: center;
             align-items: center;
             text-align: center;
-            .links-card {
-                display: inline-block;
-                width: 250px;
-                height: 250px;
-                gap: 0;
-                img {
-                    width: 120px;
-                    margin: 15px 0;
-                }
-                h1 {
-                    font-size: 3vh;
-                    max-width: none;
-                    width: auto;
-                }
-            }
-            .links-card:hover {
-                img {
-                    width: 130px;
-                }
-            }
         }
     }
     .programas {

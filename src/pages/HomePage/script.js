@@ -19,3 +19,4 @@ document.querySelectorAll('.programas').forEach(el => observer.observe(el));
 document.querySelectorAll('.report').forEach(el => observer.observe(el));
 document.querySelectorAll('.membros').forEach(el => observer.observe(el));
 document.querySelectorAll('footer').forEach(el => observer.observe(el));
+document.querySelectorAll('.licencas').forEach(el => observer.observe(el));

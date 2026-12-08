@@ -250,12 +250,25 @@ header.visible {
             width: min(100%, 300px);
             height: 380px;
             border: 3px solid transparent;
-            background:
-                linear-gradient(#14141c, #14141c) padding-box,
-                linear-gradient(135deg, #7c3aed, #06b6d4) border-box;
             border-radius: 25px;
             box-shadow: 0 10px 20px rgba(0,0,0,.7);
             gap: 0;
+            background:
+                    linear-gradient(#14141c, #14141c) padding-box,
+                    linear-gradient(
+                        135deg,
+                        #7c3aed,
+                        var(--var-main-color),
+                        #d40688,
+                        #69beff
+                    ) border-box;
+            background-size:
+                100% 100%,
+                300% 300%;
+            background-position:
+                center,
+                0% 50%;
+            animation: moverBackground 5s ease infinite;
             img {
                 width: 150px;
                 margin-top: 10px;
@@ -334,6 +347,26 @@ header.visible {
 .membros.visible {
     opacity: 1;
     transform: translateY(0);
+}
+
+@keyframes moverBackground {
+    0% {
+        background-position:
+            center,
+            0% 50%;
+    }
+
+    50% {
+        background-position:
+            center,
+            100% 50%;
+    }
+
+    100% {
+        background-position:
+            center,
+            0% 50%;
+    }
 }
 
 footer {
