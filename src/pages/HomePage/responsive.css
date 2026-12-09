@@ -1,83 +1,3 @@
-/*@media screen and (max-width: 1300px) {
-    header {
-        .header-title {
-            width: 400px;
-        }
-    }
-    .links-rapidos .links-cards .links-card h1 {
-        font-size: 1.5vh;
-    }
-}
-
-@media screen and (max-width: 1200px) {
-    header {
-        margin: 25px;
-        font-size: 1vh;
-        .header-title {
-            width: 400px;
-        }
-    }
-    .welcome-section {
-        hr {
-            width: 325px;
-        }
-        h1 {
-            font-size: 12vh
-        }
-        h2 {
-            font-size: 6vh
-        }
-    }
-    .links-rapidos {
-        .links-cards {
-            text-align: center;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            align-items: center;
-            gap: 10px;
-            .links-card {
-                width: 300px;
-                height: 180px;
-                text-align: center;
-                img {
-                    width: 120px;
-                    margin: 15px 0;
-                }
-                h1 {
-                    font-size: 1.5vh;
-                    max-width: 120px;
-                    width: 100%;
-                }
-            }
-            .links-card:hover {
-                img {
-                    width: 160px;
-                }
-            }
-        }
-    }
-    .programas {
-        .programas-list {
-            display: inline-block;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            nav {
-                border-radius: 25px 25px 0 0;
-                img {
-                    width:min(100%, 1200px);
-                    margin:auto;
-                }
-            }
-            article {
-                border-radius: 0 0 25px 25px;
-            }
-        }
-    }
-}
-
-*/
 @media screen and (max-width: 1500px) {
     header {
         .header-title {
@@ -108,29 +28,10 @@
             width: 300px;
         }
         h1 {
-            font-size: 6vh;
+            font-size: 55px;
         }
         h2 {
-            font-size: 4vh;
-        }
-    }
-    .links-rapidos {
-        margin: 5% 3%;
-        .links-cards {
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            .links-card {
-                img {
-                    width: 90px;
-                    margin: 15px 0;
-                }
-            }
-            .links-card:hover {
-                img {
-                    width: 100px;
-                }
-            }
+            font-size: 35px;
         }
     }
     .programas {
@@ -169,18 +70,10 @@
             width: 225px;
         }
         h1 {
-            font-size: 6vh;
+            font-size: 45px;
         }
         h2 {
-            font-size: 4vh;
-        }
-    }
-    .links-rapidos {
-        margin: 5% 3%;
-        .links-cards {
-            justify-content: center;
-            align-items: center;
-            text-align: center;
+            font-size: 25px;
         }
     }
     .programas {
