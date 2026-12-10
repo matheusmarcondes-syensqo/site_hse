@@ -8,7 +8,7 @@ const observer = new IntersectionObserver(
         });
     },
     {
-        threshold: 0.15 // Anima quando 15% do elemento estiver visível
+        threshold: 0.05 // Anima quando 5% do elemento estiver visível
     }
 );
 

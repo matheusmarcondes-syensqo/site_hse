@@ -24,6 +24,18 @@
         }
     }
     .welcome-section {
+        margin-bottom: 75px;
+        .background {
+            background:
+                linear-gradient(
+                        135deg,
+                        #7c3aed,
+                        var(--var-main-color),
+                        #d40688,
+                        #69beff
+                    );;
+                clip-path: polygon(10% 0, 90% 5%, 90% 60%, 0 90%);
+        }
         hr {
             width: 300px;
         }
@@ -66,6 +78,7 @@
         }
     }
     .welcome-section {
+        margin: 0;
         hr {
             width: 225px;
         }
@@ -73,7 +86,7 @@
             font-size: 45px;
         }
         h2 {
-            font-size: 25px;
+            font-size: 30px;
         }
     }
     .programas {

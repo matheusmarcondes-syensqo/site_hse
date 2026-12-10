@@ -52,8 +52,8 @@ header {
                 0 0 25px var(--var-main-color),
                 /* Brilho expandido profundo (tom ligeiramente mais escuro para espalhar a luz) */
                 0 0 35px #fd4a22,
-                0 0 55px #fd4a22,
-                0 0 75px #fd4a22;
+                0 0 45px #fd4a22,
+                0 0 55px #fd4a22;
     }
 }
 
@@ -65,32 +65,52 @@ header.visible {
 
 .welcome-section {
     text-align: center;
-    height: 500px;
-    padding-top: 10px;
+    height: 400px;
+    padding-top: 1px;
     /* Recursos para a realização da animação de entrada dos itens */
     opacity: 0;
     transform: translateY(-30px);
     transition: opacity 0.7s ease-out, transform 0.7s ease-out;
-    background:
-        linear-gradient(120deg, #0f172a, #312e81);
-        clip-path: polygon(0 0, 100% 0, 100% 62%, 0 100%);
+    .background {
+        background:
+            linear-gradient(
+                        135deg,
+                        #7c3aed,
+                        var(--var-main-color),
+                        #d40688,
+                        #69beff
+                    );
+            clip-path: polygon(25% 0, 95% 0, 90% 30%, 0 100%);
+        width: 100%;
+        height: 500px;
+        z-index: 1;
+        inset: 0;
+        position: absolute;
+        
+    }
     hr {
         width: 450px;
         height: 1px;
         border: none;
         background: var(--var-text-color);
+        position: relative;
+        z-index: 2;
     }
     h1 {
         font-family: var(--var-base-font);
         font-size: 80px;
         color: var(--var-text-color);
-        margin: -10px 20px;
+        margin: -5px 20px;
+        position: relative;
+        z-index: 2;
     }
     h2 {
         font-family: var(--var-sub-font);
         font-size: 55px;
-        color: var(--var-main-color);
+        color: #69fff5;
         margin-bottom: -15px;
+        position: relative;
+        z-index: 2;
     }
 }
 
