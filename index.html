@@ -63,6 +63,7 @@
         </div>
     </div>
     <div class="programas">
+        <div class="background"></div>
         <h1 class="section-title">Programas</h1><hr>
         <div class="programas-list">
             <nav>
@@ -75,6 +76,7 @@
         </div>
     </div>
     <div class="report">
+        <div class="background"></div>
         <h1 class="section-title">Relatório HSE</h1><hr>
         <div class="powerbi-container">
         <iframe 
@@ -83,6 +85,61 @@
             frameborder="0" 
             allowFullScreen="true">
         </iframe>
+        </div>
+    </div>
+    <div class="calendar-app">
+        <h1 class="section-title">Calendário</h1><hr>
+        <header class="calendar-header">
+            <div class="calendar-title-container">
+                <h1 id="calendar-title">Mês e ano</h1>
+            </div>
+            <nav class="calendar-navigation">
+                <button type="button" id="previous-month" class="navigation-button" aria-label="Mês anterior">&#10094;</button>
+                <button type="button" id="today-button" class="today-button">Hoje</button>
+                <button type="button" id="next-month" class="navigation-button" aria-label="Próximo mês">&#10095;</button>
+            </nav>
+        </header>
+        <div class="calendar-layout">
+            <section class="calendar-container">
+                <div class="weekdays">
+                    <div>DOM</div>
+                    <div>SEG</div>
+                    <div>TER</div>
+                    <div>QUA</div>
+                    <div>QUI</div>
+                    <div>SEX</div>
+                    <div>SÁB</div>
+                </div>
+                <div id="calendar-grid" class="calendar-grid"></div>
+            </section>
+            <aside class="event-panel">
+                <h2>Novo evento</h2><hr class="divisoria">
+                <form id="event-form">
+                    <div class="form-group">
+                        <label for="event-title">Título do evento</label>
+                        <input type="text" id="event-title" maxlength="80" placeholder="Ex.: Treinamento de segurança" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="event-start">Data inicial</label>
+                        <input type="date" id="event-start" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="event-end">Data final</label>
+                        <input type="date" id="event-end" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="event-color">Cor do evento</label>
+                        <input type="color" id="event-color" value="#ff6848">
+                    </div>
+                    <button type="submit" class="add-event-button">Adicionar evento</button>
+                    <button type="button" id="clear-events" class="clear-events-button">Remover todos</button>
+                    <p id="form-message" class="form-message" aria-live="polite"></p>
+                </form>
+                <p class="event-instructions">
+                    Clique em um dia para selecionar a data.
+                    Clique em um evento para removê-lo.
+                </p>
+            </aside>
         </div>
     </div>
     <div class="membros">
