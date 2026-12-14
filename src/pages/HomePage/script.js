@@ -22,6 +22,62 @@ document.querySelectorAll('.membros').forEach(el => observer.observe(el));
 document.querySelectorAll('footer').forEach(el => observer.observe(el));
 document.querySelectorAll('.licencas').forEach(el => observer.observe(el));
 
+document.addEventListener("click", async (event) => {
+    const button = event.target.closest(".copy-btn");
+    if (!button.dataset.originalHtml) {
+        button.dataset.originalHtml = button.innerHTML;
+    }
+
+    clearTimeout(button.copyTimeout);
+    button.textContent = "✓";
+    button.copyTimeout = setTimeout(() => {
+        button.innerHTML = button.dataset.originalHtml;
+    }, 10000);
+
+    if (!button) return;
+    const container = button.closest(".footer-contact-section-line");
+    if (!container) return;
+    const link = container.querySelector("a");
+    const message = container.querySelector(".copy-message");
+    if (!link) return;
+    let texto = link.href;
+    if (texto.startsWith("mailto:")) {
+        texto = texto.replace(/^mailto:/, "").split("?")[0];
+    }
+    try {
+        if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(texto);
+        } else {
+            copiarAlternativo(texto);
+        }
+        if (message) {
+            message.textContent = "✓";
+            clearTimeout(message.copyTimeout);
+        }
+        console.log("Copiado:", texto);
+    } catch (error) {
+        console.error("Erro ao copiar:", error);
+        if (message) {
+            message.textContent = "Erro ao copiar!";
+        }
+    }
+});
+
+function copiarAlternativo(texto) {
+    const input = document.createElement("textarea");
+    input.value = texto;
+    input.style.position = "fixed";
+    input.style.opacity = "0";
+    document.body.appendChild(input);
+    input.focus();
+    input.select();
+    const copiou = document.execCommand("copy");
+    document.body.removeChild(input);
+    if (!copiou) {
+        throw new Error("Não foi possível copiar o texto.");
+    }
+}
+
 const calendarGrid = document.getElementById("calendar-grid");
 const calendarTitle = document.getElementById("calendar-title");
 

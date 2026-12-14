@@ -39,7 +39,7 @@
                         #d40688,
                         #69beff
                     );;
-                clip-path: polygon(10% 0, 90% 5%, 90% 60%, 0 90%);
+                clip-path: polygon(50% 15%, 85% 0%, 100% 50%, 50% 100%, 0% 50%, 15% 0%);
         }
         hr {
             width: 300px;
@@ -192,6 +192,11 @@
             }
         }
     }
+    footer {
+        .footer-contact {
+            display: inline-block;
+        }
+    }
 }
 
 @media screen and (max-width: 376px) {
@@ -201,6 +206,9 @@
         .header-title {
             width: 250px;
         }
+    }
+    .section-title {
+        font-size: 38px;
     }
     .welcome-section {
         margin: 0;

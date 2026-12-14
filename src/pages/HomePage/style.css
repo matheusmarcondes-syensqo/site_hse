@@ -9,22 +9,6 @@
     color-scheme: light dark;
     --var-calendar-back: #fef9ed;
     --var-calendar-cell-border: RGBA(0, 0, 0, 0.2);
-
-        --background-color: #f3f5f7;
-    --panel-color: #ffffff;
-
-    --text-color: #17191c;
-    --secondary-text-color: #697386;
-
-    --border-color: #dde2e8;
-
-    --primary-color: #ff6848;
-    --primary-hover-color: #eb5638;
-
-    --today-background: #fff0ec;
-    --other-month-background: #f7f8fa;
-
-    --border-radius: 14px;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -100,9 +84,9 @@ header.visible {
                         #d40688,
                         #69beff
                     );
-            clip-path: polygon(25% 0, 95% 0, 90% 30%, 0 100%);
+            clip-path: polygon(50% 0%, 62% 25%, 85% 15%, 75% 38%, 100% 50%, 75% 62%, 85% 85%, 62% 75%, 50% 100%, 38% 75%, 15% 85%, 25% 62%, 0% 50%, 25% 38%, 15% 15%, 38% 25%);
         width: 100%;
-        height: 500px;
+        height: 800px;
         z-index: 1;
         inset: 0;
         position: absolute;
@@ -126,7 +110,7 @@ header.visible {
     h2 {
         font-family: var(--var-sub-font);
         font-size: 55px;
-        color: #69fff5;
+        color: #6969ff;
         margin-bottom: -15px;
         position: relative;
         z-index: 2;
@@ -836,12 +820,15 @@ button:focus-visible {
 }
 
 footer {
+    margin-top: 2%;
+    display: flex;
+    flex-direction: column;
     text-align: center;
     font-family: var(--var-base-font);
     background: var(--var-contrast-color);
-    height: 50px;
-    line-height: 50px;
+    align-items: center;
     bottom: 0;
+    padding-bottom: 10px;
     /* Recursos para a realização da animação de entrada dos itens */
     opacity: 0;
     transform: translateY(-30px);
@@ -852,6 +839,55 @@ footer {
     }
     a {
         text-decoration: none;
+    }
+    .footer-contact {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        .footer-contact-section {
+            display: inline-block;
+            align-items: center;
+            width: 200px;
+            .footer-contact-section-line {
+                display: flex;
+                gap: 5px;
+                align-items: center;
+                justify-content: right;
+                margin-bottom: 10px;
+                h1 {
+                    font-size: 26px;
+                }
+                img {
+                    width: 35px;
+                    margin: 0;
+                }
+                a {
+                    max-width: 120px;
+                    width: 100%;
+                    text-decoration: underline;
+                    text-wrap: wrap;
+                    word-break: break-word;
+                    color: var(--var-main-color);
+                }
+                button {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    border: none;
+                    border-radius: 5px;
+                    cursor: pointer;
+                    width: 23px;
+                    height: 27px;
+                    background: transparent;
+                    transition: 0.3s ease;
+                    font-size: 22px;
+                    color: var(--var-text-color);
+                }
+                button:hover {
+                    background: var(--var-bg-color);
+                }
+            }
+        }
     }
 }
 
