@@ -1,4 +1,7 @@
 @media screen and (max-width: 1500px) {
+    .welcome-background {
+        height: 100%;
+    }
     header {
         .header-title {
             width: 250px;
@@ -13,9 +16,17 @@
             }
         }
     }
+    .programas {
+        .section-title {
+            padding: 5px;
+            video {
+                height: 35%;
+            }
+        }
+    }
     .report {
         .background {
-            height: 800px
+            height: 750px
         }
     }
 }
@@ -60,12 +71,17 @@
             nav {
                 border-radius: 25px 25px 0 0;
                 img {
+                    height: 450px;
                     width:min(100%,720px);
                     margin:auto;
+                    border-radius: 25px 25px 0 0;
                 }
             }
             article {
                 border-radius: 0 0 25px 25px;
+                .page-btn {
+                    position: relative;
+                }
             }
         }
     }

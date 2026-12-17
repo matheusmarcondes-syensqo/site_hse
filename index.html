@@ -7,22 +7,26 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Clarity+City:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/site_hse/src/pages/HomePage/style.css">
+    <link rel="stylesheet" href="/site_hse/src/pages/HomePage/styles.css">
     <link rel="stylesheet" href="/site_hse/src/pages/HomePage/responsive.css">
     <link rel="icon" type="image/png" href="/site_hse/src/assets/images/logo_hse.png">
 </head>
 <body>
+    <video class="welcome-background" autoplay muted loop playsinline aria-hidden="true">
+            <source src="/site_hse/src/assets/videos/video_spaceman.mp4" type="video/mp4">
+    </video>
     <header>
         <h1 class="header-title">Health, Safety & Environment</h1>
     </header>
     <div class="welcome-section">
-        <div class="background"></div>
         <h2>Seja bem-vindo!</h2>
         <hr>
         <h1>Saúde, Segurança e Meio Ambiente</h1>
     </div>
     <div class="links-rapidos">
-        <h1 class="section-title">Links Úteis</h1><hr>
+        <div class="section-title">
+            <h1>Links Úteis</h1>
+        </div><hr>
         <div class="links-cards">
             <a href="https://forms.cloud.microsoft/e/L7dKYG1pwm" target="_blank" class="links-card">
                 <img src="/site_hse/src/assets/images/logo_prqa.png" alt="Arte representativa do PR/QA">
@@ -36,7 +40,7 @@
                 <img src="/site_hse/src/assets/images/logo_inp.png" alt="Arte representativa do Formulário de Inserção de Novos Produtos">
                 <h1>Inserção de Novos Produtos</h1>
             </a>
-            <a href="/site_hse/src/pages/licencasPage/licensasPage.html" class="links-card">
+            <a href="/site_hse/src/pages/licencasPage/licencasPage.html" class="links-card">
                 <img src="/site_hse/src/assets/images/logo_licencas.png" alt="Arte representativa das Licenças">
                 <h1>Licenças</h1>
             </a>
@@ -60,24 +64,66 @@
                 <img src="/site_hse/src/assets/images/logo_gestaoprqa.png" alt="Arte representativa da Planilha de Gestão de PR/QA">
                 <h1>Gestão PR/QA - Taboão da Serra</h1>
             </a>
+            <a href="https://syensqosa.sharepoint.com/:x:/r/sites/shdqhsescogbunovecare/Shared%20Documents/HSE/DDS/PLANILHA%20DE%20CONTROLE%20DE%20DI%C3%81LOGO%20DE%20SEGURAN%C3%87A%20-%202026.xlsx?d=wf2c1d68be8744546bf8385c99469d455&csf=1&web=1&e=0B1iyM" target="_blank" class="links-card">
+                <img src="/site_hse/src/assets/images/logo_gestaoprqa.png" alt="Arte representativa da Planilha de Gestão de PR/QA">
+                <h1>Planilha de Controle - DDS</h1>
+            </a>
+            <a href="https://syensqosa.sharepoint.com/:f:/r/sites/shdqhsescogbunovecare/Shared%20Documents/HSE/PRODUTOS%20QU%C3%8DMICOS?d=wbf519caf726d465ca1d453f55624d002&csf=1&web=1&e=x0v6TV" target="_blank" class="links-card">
+                <img src="/site_hse/src/assets/images/logo_gestaoprqa.png" alt="Arte representativa da Planilha de Gestão de PR/QA">
+                <h1>Produtos Químicos</h1>
+            </a>
         </div>
     </div>
     <div class="programas">
-        <div class="background"></div>
-        <h1 class="section-title">Programas</h1><hr>
+        <div class="section-title">
+            <video autoplay muted loop playsinline aria-hidden="true">
+                <source src="/site_hse/src/assets/videos/video_planet.mp4" type="video/mp4">
+            </video>
+            <h1>Gestão HSE</h1>
+        </div>
         <div class="programas-list">
             <nav>
-                <img src="/site_hse/src/assets/images/logo_hse.png">
+                <img src="/site_hse/src/assets/images/safety.png" alt="Mulher com EPIs em planta química">
             </nav>
             <article>
-                <h1>EITA!</h1>
-                <p>Um programa</p>
+                <h1>Segurança</h1>
+                <!-- Análise de Risco: APR, APRHO e CTES - CIPA - Controle de Emergencia - Controle de Pragas - DDS (Link Útil) - EPIs - Incidentes - Integração - Laudos_Programas - Produtos Químicos (links úteis talvez) -  -->
+                <p>A <strong>segurança</strong> começa com a atitude de cada um. Uma cultura de segurança forte é construída diariamente por meio da <strong>conscientização</strong>, do <strong>cuidado mútuo</strong> e da <strong>prevenção</strong>, garantindo que todos possam realizar suas atividades com segurança e retornar para casa com saúde.</p>
+                <div class="page-btn">
+                    <a href="/site_hse/src/pages/segPage/segPage.html">Página de Segurança</a>
+                </div>
+            </article>
+        </div>
+        <div class="programas-list">
+            <nav>
+                <img src="/site_hse/src/assets/images/environment.png" alt="Mãos apoiando o globo">
+            </nav>
+            <article>
+                <h1>Meio Ambiente</h1>
+                <p>Cuidar do meio ambiente é uma <strong>responsabilidade compartilhada</strong>. Por meio de pequenas atitudes diárias, como evitar desperdícios, separar corretamente os resíduos e preservar os recursos naturais, podemos construir uma <strong>cultura ambiental</strong> sólida e contribuir para um <strong>futuro melhor</strong>.</p>
+                <div class="page-btn">
+                    <a href="/site_hse/src/pages/envPage/envPage.html">Página de Meio Ambiente</a>
+                </div>
+            </article>
+        </div>
+        <div class="programas-list">
+            <nav>
+                <img src="/site_hse/src/assets/images/health.png" alt="Médico trabalhando em um tablet">
+            </nav>
+            <article>
+                <h1>Saúde Ocupacional</h1>
+                <p>Cuidar da saúde é valorizar a <strong>vida</strong>. A saúde ocupacional promove um ambiente de trabalho mais <strong>saudável e acolhedor</strong>, incentivando hábitos <strong>preventivos</strong>, o equilíbrio <strong>físico e mental</strong> e o <strong>cuidado mútuo</strong>. Afinal, o bem-estar de cada colaborador é essencial para o <strong>sucesso coletivo</strong>.</p>
+                <div class="page-btn">
+                    <a href="/site_hse/src/pages/healthPage/healthPage.html">Página de Saúde Ocupacional</a>
+                </div>
             </article>
         </div>
     </div>
     <div class="report">
         <div class="background"></div>
-        <h1 class="section-title">Relatório HSE</h1><hr>
+        <div class="section-title">
+            <h1>Relatório HSE</h1>
+        </div><hr>
         <div class="powerbi-container">
         <iframe 
             title="Relatório HSE"
@@ -88,7 +134,9 @@
         </div>
     </div>
     <div class="calendar-app">
-        <h1 class="section-title">Calendário</h1><hr>
+        <div class="section-title">
+            <h1>Calendário</h1>
+        </div><hr>
         <header class="calendar-header">
             <div class="calendar-title-container">
                 <h1 id="calendar-title">Mês e ano</h1>
@@ -143,7 +191,9 @@
         </div>
     </div>
     <div class="membros">
-        <h1 class="section-title">Membros do HSE</h1>
+        <div class="section-title">
+            <h1>Membros do HSE</h1>
+        </div>
         <hr class="divisoria">
         <div class="membros-list">
             <div class="membros-card">
@@ -375,7 +425,7 @@
                 </div>
                 <div class="footer-contact-section-line">
                     <img src="/site_hse/src/assets/images/github.png" alt="Logotipo do GitHub">
-                    <a class="link-footer" href="https://github.com/matheusmarcondes-syensqo/site_hse.git" target="_blank">Repositório</a>
+                    <a class="link-footer" href="https://github.com/matheusmarcondes-syensqo.git" target="_blank">Repositório</a>
                     <button type="button" class="copy-btn">&#x2398;</button>
                     <span id="copy-message"></span>
                 </div>

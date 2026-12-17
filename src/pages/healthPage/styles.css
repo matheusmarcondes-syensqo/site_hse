@@ -1,0 +1,50 @@
+:root {
+    /* Variáveis do modo claro */
+    --var-bg-color: #FAF9F6;
+    --var-text-color: #363636;
+    --var-contrast-color: #EFECE6;
+    --var-main-color: #FF6541;
+    --var-base-font: 'Poppins', sans-serif;
+    --var-sub-font: 'Clarity City', sans-serif;
+    color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        /* Variáveis do modo escuro */
+        --var-bg-color: #252525;
+        --var-text-color: #eeeeee;
+        --var-contrast-color: #474747;
+    }
+}
+
+body {
+    margin: 0;
+    background: var(--var-bg-color);
+}
+
+.voltar-btn {
+    display: inline-flex;
+    width: 80px;
+    background: var(--var-main-color);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin: 15px;
+    position: fixed;
+    top: 0;
+    z-index: 2;
+    a {
+        display: flex;
+        font-family: var(--var-base-font);
+        color: #eeeeee;
+        font-weight: 700;
+        text-decoration: none;
+        font-size: 20px;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 100%;
+        transition: 0.3s ease;
+   }
+}
