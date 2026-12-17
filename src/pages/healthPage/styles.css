@@ -48,3 +48,11 @@ body {
         transition: 0.3s ease;
    }
 }
+
+.voltar-btn:hover {
+    background: var(--var-text-color);
+    width: 95px;
+    a:hover {
+        color: var(--var-bg-color);
+    }
+} 
