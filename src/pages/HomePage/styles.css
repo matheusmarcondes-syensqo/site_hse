@@ -398,13 +398,15 @@ header.visible {
                 text-wrap: wrap;
                 word-break: break-word;
             }
-            .lideranca-content {
+            .lideranca-content { /*determinar tamanho máximo*/
                 display: flex;
                 justify-content: center;
+                max-width: 430px;
+                width: 100%;
                 margin: 10px;
                 .lideranca-content-btn {
                     display: inline-flex;
-                    width: 120px;
+                    width: 130px;
                     height: 60px;
                     background: var(--var-text-color);
                     border: 2px solid var(--var-text-color);
