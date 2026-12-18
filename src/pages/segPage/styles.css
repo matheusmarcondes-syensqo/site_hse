@@ -55,4 +55,14 @@ body {
     a:hover {
         color: var(--var-bg-color);
     }
-} 
+}
+
+.section-title {
+    display: flex;
+    justify-content: center;
+    h1 {
+        font-family: var(--var-base-font);
+        color: var(--var-text-color);
+        font-size: 40px;
+    }
+}
