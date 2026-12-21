@@ -22,6 +22,7 @@ document.querySelectorAll('.calendar-app').forEach(el => observer.observe(el));
 document.querySelectorAll('.membros').forEach(el => observer.observe(el));
 document.querySelectorAll('footer').forEach(el => observer.observe(el));
 document.querySelectorAll('.licencas').forEach(el => observer.observe(el));
+document.querySelectorAll('.seguranca').forEach(el => observer.observe(el));
 
 document.addEventListener("click", async (event) => {
     const button = event.target.closest(".copy-btn");

@@ -336,7 +336,7 @@ header.visible {
 }
 
 .lideranca {
-    margin: 30px 0;
+    margin: 5% 0;
     background: var(--var-main-color);
     /* Recursos para a realização da animação de entrada dos itens */
     opacity: 0;
@@ -960,6 +960,7 @@ button:focus-visible {
     opacity: 1;
     transform: translateY(0);
 }
+
 /* Recursos para a realização da animação de fluídes das bordas dos cards */
 @keyframes moverBackground {
     0% {
