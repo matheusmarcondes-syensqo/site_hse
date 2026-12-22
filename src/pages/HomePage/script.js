@@ -24,6 +24,13 @@ document.querySelectorAll('footer').forEach(el => observer.observe(el));
 document.querySelectorAll('.licencas').forEach(el => observer.observe(el));
 document.querySelectorAll('.seguranca').forEach(el => observer.observe(el));
 
+function openMenu() {
+    const nav = document.getElementById("nav");
+    if (nav.classList.contains("nav-container")) {
+        nav.classList.toggle("visible");
+    }
+}
+
 document.addEventListener("click", async (event) => {
     const button = event.target.closest(".copy-btn");
     if (!button.dataset.originalHtml) {

@@ -12,8 +12,36 @@
     <link rel="icon" type="image/png" href="/site_hse/src/assets/images/logo_hse.png">
 </head>
 <body>
+    <div class="menu-btn">
+            <button onclick="openMenu()">☰</button>
+        </div>
+    <div class="nav-container" id="nav">
+        <div class="nav-list">
+            <div class="nav-list-btn">
+                <a href="#links-uteis">Links Úteis</a>
+            </div>
+            <div class="nav-list-btn">
+                <a href="#programas-hse">Gestão HSE</a>
+            </div>
+            <div class="nav-list-btn">
+                <a href="#secao-lideranca">Liderança</a>
+            </div>
+            <div class="nav-list-btn">
+                <a href="#relatorio">Relatório HSE</a>
+            </div>
+            <div class="nav-list-btn">
+                <a href="#calendario">Calendário</a>
+            </div>
+            <div class="nav-list-btn">
+                <a href="#membros-hse">Membros do HSE</a>
+            </div>
+            <div class="nav-list-btn">
+                <a href="#rodape">Rodapé</a>
+            </div>
+        </div>
+    </div>
     <video class="welcome-background" autoplay muted loop playsinline aria-hidden="true">
-            <source src="/site_hse/src/assets/videos/video_spaceman.mp4" type="video/mp4">
+        <source src="/site_hse/src/assets/videos/video_spaceman.mp4" type="video/mp4">
     </video>
     <header>
         <h1 class="header-title">Health, Safety & Environment</h1>
@@ -23,7 +51,7 @@
         <hr>
         <h1>Saúde, Segurança e Meio Ambiente</h1>
     </div>
-    <div class="links-rapidos">
+    <div class="links-rapidos" id="links-uteis">
         <div class="section-title">
             <h1>Links Úteis</h1>
         </div><hr>
@@ -70,7 +98,7 @@
             </a>
         </div>
     </div>
-    <div class="programas">
+    <div class="programas" id="programas-hse">
         <div class="section-title">
             <video autoplay muted loop playsinline aria-hidden="true">
                 <source src="/site_hse/src/assets/videos/video_planet.mp4" type="video/mp4">
@@ -115,7 +143,7 @@
             </article>
         </div>
     </div>
-    <div class="lideranca">
+    <div class="lideranca" id="secao-lideranca">
         <div class="lideranca-title">
             <h1>Liderança</h1>
         </div>
@@ -149,7 +177,7 @@
             </div>
         </div>
     </div>
-    <div class="report">
+    <div class="report" id="relatorio">
         <div class="background"></div>
         <div class="section-title">
             <h1>Relatório HSE</h1>
@@ -163,7 +191,7 @@
         </iframe>
         </div>
     </div>
-    <div class="calendar-app">
+    <div class="calendar-app" id="calendario">
         <div class="section-title">
             <h1>Calendário</h1>
         </div><hr>
@@ -220,7 +248,7 @@
             </aside>
         </div>
     </div>
-    <div class="membros">
+    <div class="membros" id="membros-hse">
         <div class="section-title">
             <h1>Membros do HSE</h1>
         </div>
@@ -428,7 +456,7 @@
             </div>
         </div>
     </div>
-    <footer>
+    <footer id="rodape">
         <p>Desenvolvido por <a href="https://linkedin.com/in/matheus-marcondes-a8a6bb2a3" target="_blank">Matheus Marcondes</a></p>
         <div class="footer-contact">
             <div class="footer-contact-section">

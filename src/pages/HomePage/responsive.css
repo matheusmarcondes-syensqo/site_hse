@@ -38,6 +38,14 @@
 }
 
 @media screen and (max-width: 720px) {
+    .menu-btn {
+        position: fixed;
+        z-index: 3;
+        button {
+            margin: 10px;
+            left: 0;
+        }
+    }
     header {
         margin: 25px;
         font-size: 7px;
