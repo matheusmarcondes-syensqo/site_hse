@@ -37,147 +37,141 @@ body {
     }
 }
 
-.seguranca {
-    margin: 0;
-    margin-bottom: 5%;
+.section-title-seg {
+    padding: 30px 0;
+    display: flex;
     justify-content: center;
-    align-items: center;
-    font-family: var(--var-base-font);
-    /* Recursos para a realização da animação de entrada dos itens */
-    opacity: 0;
-    transform: translateY(-30px);
-    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
-    .section-title {
-        padding: 30px 0;
+    h1 {
+        color: #EEEEEE;
+        font-size: 70px;
+        font-family: "Syensqo-Font", sans-serif;
+        letter-spacing: 5px;
+        position: relative;
+        z-index: 1;
+    }
+    video {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        z-index: 0;
+        filter: brightness(80%);
+        -webkit-mask-image: linear-gradient(to bottom, var(--var--bg-color) 100%, transparent 90%);
+        mask-image: linear-gradient(to bottom, var(--var-bg-color) 70%, transparent 90%);
+    }
+}
+
+.seg-list {
+    margin: 0 15% 2% 15%;
+    font-family: var(--var-base-font); 
+    nav {
         display: flex;
+        width: 100%;
+        height: 250px;
+        margin: 0;
+        border-radius: 15px 15px 0 0;
         justify-content: center;
+        align-items: center;
+        position: relative;
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            z-index: 0;
+            border-radius: 15px 15px 0 0;
+            filter: brightness(50%);
+        }
         h1 {
-            color: #EEEEEE;
-            font-size: 70px;
-            font-family: "Syensqo-Font", sans-serif;
-            letter-spacing: 5px;
             position: relative;
             z-index: 1;
-        }
-        video {
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 300px;
-            object-fit: cover;
-            z-index: 0;
-            opacity: 0.9;
-            -webkit-mask-image: linear-gradient(to bottom, var(--var--bg-color) 100%, transparent 90%);
-            mask-image: linear-gradient(to bottom, var(--var-bg-color) 70%, transparent 90%);
+            color: var(--var-main-color);
+            font-weight: 800;
+            font-size: 50px;
         }
     }
-    .epi-list {
-        margin: 0 5%;
-        nav {
-            display: flex;
-            width: 100%;
-            height: 250px;
-            margin: 0;
-            border-radius: 15px 15px 0 0;
+    .seg-section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        background: var(--var-contrast-color);
+        border-radius: 0 0 15px 15px;
+        gap: 10px;
+        flex-wrap: wrap;
+        .seg-sub-section {
+            border: 4px solid transparent;
+            border-radius: 15px;
+            margin: 20px;
             justify-content: center;
             align-items: center;
-            position: relative;
-            img {
-                width: 100%;
-                height: 100%;
-                object-fit: cover;
-                position: absolute;
-                z-index: 0;
-                border-radius: 15px 15px 0 0;
-                filter: brightness(70%);
-            }
+            width: 450px;
+            /* Recursos para a realização da animação de fluídes das bordas dos cards */
+            background:
+                    linear-gradient(var(--var-bg-color), var(--var-bg-color)) padding-box,
+                    linear-gradient(
+                        135deg,
+                        #7c3aed,
+                        var(--var-main-color),
+                        #d40688,
+                        #69beff
+                    ) border-box;
+            background-size:
+                100% 100%,
+                300% 300%;
+            background-position:
+                center,
+                0% 50%;
+            animation: moverBackground 5s ease infinite;
             h1 {
-                position: relative;
-                z-index: 1;
-                color: var(--var-main-color);
-                font-size: 50px;
-            }
-        }
-        .epi-section {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            margin: 0;
-            background: var(--var-contrast-color);
-            border-radius: 0 0 15px 15px;
-            gap: 10px;
-            flex-wrap: wrap;
-            .epi-sub-section {
-                display: inline-block;
-                border: 4px solid transparent;
-                border-radius: 15px;
-                margin: 20px;
+                color: var(--var-text-color);
+                font-size: 30px;
+                display: flex;
                 justify-content: center;
-                align-items: center;
-                width: 800px;
-                /* Recursos para a realização da animação de fluídes das bordas dos cards */
-                background:
-                        linear-gradient(var(--var-bg-color), var(--var-bg-color)) padding-box,
-                        linear-gradient(
-                            135deg,
-                            #7c3aed,
-                            var(--var-main-color),
-                            #d40688,
-                            #69beff
-                        ) border-box;
-                background-size:
-                    100% 100%,
-                    300% 300%;
-                background-position:
-                    center,
-                    0% 50%;
-                animation: moverBackground 5s ease infinite;
-                h1 {
-                    color: var(--var-text-color);
-                    font-size: 32px;
+            }
+            hr {
+                border: none;
+                height: 3px;
+                width: 100px;
+                background: var(--var-main-color);
+                margin-top: -30px;
+            }
+            .seg-sub-section-content {
+                margin-bottom: 10px;
+                display: flex;
+                justify-content: center;
+                width: 100%;
+                flex-wrap: wrap;
+                .seg-sub-section-content-btn {
                     display: flex;
-                    justify-content: center;
-                }
-                hr {
-                    border: none;
-                    height: 3px;
-                    width: 100px;
+                    text-align: center;
+                    width: 180px;
+                    height: 70px;
                     background: var(--var-main-color);
-                    margin-top: -30px;
-                }
-                .epi-sub-section-content {
-                    margin: 2%;
-                    display: flex;
-                    justify-content: center;
-                    .epi-sub-section-content-btn {
-                        display: inline-flex;
-                        width: 180px;
-                        height: 70px;
-                        background: var(--var-main-color);
-                        border-radius: 10px;
-                        cursor: pointer;
+                    border-radius: 10px;
+                    cursor: pointer;
+                    transition: 0.3s ease;
+                    margin: 5px;
+                    a {
+                        display: flex;
+                        font-family: var(--var-base-font);
+                        color: #eeeeee;
+                        font-weight: 700;
+                        text-decoration: none;
+                        font-size: 18px;
+                        align-items: center;
+                        justify-content: center;
+                        width: 100%;
+                        height: 100%;
                         transition: 0.3s ease;
-                        margin: 15px;
-                        a {
-                            display: flex;
-                            font-family: var(--var-base-font);
-                            color: #eeeeee;
-                            font-weight: 700;
-                            text-decoration: none;
-                            font-size: 20px;
-                            align-items: center;
-                            justify-content: center;
-                            width: 100%;
-                            height: 100%;
-                            transition: 0.3s ease;
-                        }
                     }
-                    .epi-sub-section-content-btn:hover {
-                        background: var(--var-text-color);
-                        width: 195px;
-                        a:hover {
-                            color: var(--var-bg-color);
-                        }
+                }
+                .seg-sub-section-content-btn:hover {
+                    background: var(--var-text-color);
+                    width: 195px;
+                    a:hover {
+                        color: var(--var-bg-color);
                     }
                 }
             }
@@ -212,10 +206,19 @@ body {
 }
 
 @media screen and (max-width: 720px) {
-    .seguranca {
-        .section-title {
+    .section-title-seg {
+        h1 {
+            font-size: 50px;
+        }
+    }
+    .seg-list {
+        margin: 0 5% 0 5%;
+        nav {
+            text-wrap: wrap;
+            word-break: break-word;
+            text-align: center;
             h1 {
-                font-size: 50px;
+                font-size: 40px;
             }
         }
     }
